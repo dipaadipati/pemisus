@@ -1,0 +1,24 @@
+{
+  "name": "pemisus",
+  "version": "1.0.0",
+  "description": "Pemilihan Khusus",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "gib": "./gib.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "JokoUI": "git+https://github.com/anfieldlad/JokoUI",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.0"
+  }
+}
